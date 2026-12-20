@@ -1,14 +1,16 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b47987,50:6f3e4c,100:6e4249&height=200&section=header&text=Hana%20Soummar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Morocco&descAlignY=58&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b47987,50:6f3e4c,100:6e4249&height=200&section=header&text=Hana%20Soummar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20Scientist%20%E2%80%A2%20AI%20Engineer&descAlignY=58&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=D98CA3&size=18&pause=1000&center=true&vCenter=true&width=800&lines=AI+Engineer;Data+Scientist;Data+Analyst;Machine+Learning+Practitioner;NLP+Researcher;Building+AI+for+Real-World+Impact" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=D98CA3&size=18&pause=1000&center=true&vCenter=true&width=800&lines=Data+Scientist;AI+Engineer;Machine+Learning+Practitioner;NLP+%26+Generative+AI;Building+End-to-End+AI+Solutions" />
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hana%20Soummar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanasoummar/)
 [![Email](https://img.shields.io/badge/Gmail-Contact-B47987?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soummarhana@gmail.com)
-[![Status](https://img.shields.io/badge/Status-%F0%9F%9F%A2%20Open%20to%20Opportunities-success?style=for-the-badge)](mailto:soummarhana@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-B47987?style=for-the-badge&logo=vercel&logoColor=white)](https://hana-soummar.vercel.app)
+[![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=for-the-badge)](mailto:soummarhana@gmail.com)
 
 </div>
 
@@ -16,47 +18,48 @@
 
 ---
 
-## `$ Whoami`
+## `$ whoami`
 
 ```python
 class HanaSoummar:
 
     def __init__(self):
-        self.education = "M.Sc. Information Systems & Intelligent Systems @ INSEA"
-        self.location = "Morocco 🇲🇦"
+        self.education = "M.Sc. in Information Systems & Intelligent Systems @ INSEA"
+        self.location = "Morocco"
+
         self.roles = [
             "Data Scientist",
-            "AI Engineer",
-            "Data Analyst",
-            "Business Intelligence Analyst",
+            "AI Engineer"
         ]
 
         self.interests = [
             "Machine Learning",
+            "Deep Learning",
             "Natural Language Processing",
-            "Generative AI",
-            "Data Engineering",
-            "Business Intelligence",
-            "Multi-Agent Systems",
-            "Advanced RAG Architectures",
-            "Agentic AI Systems",
-            "MLOps & Production AI",
-            "Large Language Model Fine-Tuning",
-            "Scalable Data Platforms"
+            "Generative AI & LLMs",
+            "Data Science",
+            "MLOps & Model Deployment",
+            "Cloud Computing"
         ]
 
-        self.current_goal = (
-            "Building end-to-end AI products that move "
-            "from raw data to business impact. "
-            "From raw CSV to deployed AI."
+        self.current_focus = [
+            "End-to-End ML Systems",
+            "LLM Applications",
+            "MLOps & Cloud Technologies"
+        ]
+
+        self.goal = (
+            "Building intelligent applications that transform "
+            "data into actionable business solutions."
         )
+
 
 hana = HanaSoummar()
 ```
 
 <div align="center">
 
-### ✨ I don't just analyze data. I find the story inside it and engineer the systems that act on it.
+### I build intelligent systems that turn data into meaningful solutions.
 
 </div>
 
@@ -64,41 +67,43 @@ hana = HanaSoummar()
 
 ---
 
-## `$ cat Experience.log`
+## `$ cat experience.log`
 
 <table>
 <tr>
-<td width="8%" align="center"><b>2025</b></td>
-<td width="92%">
+<td width="12%" align="center"><b>2025</b></td>
+<td width="88%">
 
-<strong>🔬 Oracle R&D Center — Research Assistant</strong> <code>Feb 2025 → Aug 2025</code>
+**Oracle R&D Center — AI Research Assistant** `Feb 2025 → Aug 2025`
 
-<ul>
-<li>Built an AI-powered <strong>Support Ticket Similarity Matching</strong> system in production.</li>
-<li><strong>Pipeline:</strong> Sentence Embeddings → ChromaDB → Cross-Encoder → FastAPI → React.js</li>
-<li><strong>Result:</strong> Automated semantic grouping of support tickets at enterprise scale.</li>
-</ul>
-
-</td>
-</tr>
-<tr>
-<td width="8%" align="center"><b>2024</b></td>
-<td width="92%">
-
-**🏭 3D Smart Factory — AI Intern** `Jul → Sep 2024`
-
-Designed a **3D Indoor Scene Segmentation System** using PyTorch point cloud deep learning.
-Integrated **Weights & Biases** for experiment tracking and **Open3D** for spatial visualization.
+- Designed an AI-powered semantic search system for identifying similar support tickets across **109,000+ historical tickets**.
+- Built a retrieval pipeline using Sentence Transformers, ChromaDB and Cross-Encoder reranking.
+- Achieved **87% Precision@5** with response times below **200 ms**.
+- Integrated the solution into a web application using FastAPI and React.js.
 
 </td>
 </tr>
+
 <tr>
-<td width="8%" align="center"><b>2023</b></td>
-<td width="92%">
+<td width="12%" align="center"><b>2024</b></td>
+<td width="88%">
 
-**💼 Vala Orange — Web Dev Intern** `Apr → Jun 2023`
+**3D Smart Factory — AI Engineering Intern** `Jul 2024 → Sep 2024`
 
-Full-stack **HR Management System** with Laravel — real-time dashboards for operational monitoring.
+- Developed a 3D point cloud segmentation model using PyTorch.
+- Achieved **78% mIoU** on an indoor dataset.
+- Used Weights & Biases for experiment tracking and Open3D for 3D visualization.
+
+</td>
+</tr>
+
+<tr>
+<td width="12%" align="center"><b>2023</b></td>
+<td width="88%">
+
+**Creative Internet Solutions — Full Stack Developer Intern** `Apr 2023 → Jun 2023`
+
+- Developed an HR management application using Laravel, with interactive dashboards for reporting and data monitoring.
 
 </td>
 </tr>
@@ -110,190 +115,188 @@ Full-stack **HR Management System** with Laravel — real-time dashboards for op
 
 ## `$ ls projects/`
 
----
+### 1. [TelcoInsight — Customer Churn Prediction & MLOps](https://github.com/Hanasoummar/TelcoInsight)
 
-### 🧠 DarijaBERT LoRA Fine-Tuning — Moroccan Darija NLP
-**Low-resource NLP · Research-grade · Full pipeline**
+**End-to-end Machine Learning · MLOps · Full Stack Application**
 
-Fine-tuned `SI2M-Lab/DarijaBERT` using **LoRA (PEFT)** for efficient domain-specific classification of low-resource Moroccan dialectal Arabic.
+An end-to-end churn prediction platform that estimates customer churn probability and provides an interactive interface for exploring predictions and model performance.
 
+**Key results**
+
+| Metric | Result |
+|---|---:|
+| Customers | 7,043 |
+| Model | XGBoost |
+| ROC-AUC | **83.84%** |
+| F1-score | 63.69% |
+| Recall | 70.59% |
+| Precision | 58.02% |
+
+**Pipeline**
+
+```text
+Data Validation → Preprocessing → Model Training
+       ↓
+   Evaluation & MLflow Tracking
+       ↓
+   FastAPI Prediction API
+       ↓
+    React Dashboard
+       ↓
+ Docker & GitHub Actions
 ```
-Dataset → Preprocessing → Tokenization → DarijaBERT → LoRA Fine-Tuning → Evaluation → Visualization
-```
 
-**Training results:**
-
-| Metric | Score |
-|---|---|
-| Accuracy | **79.67%** |
-| F1-Score | **78.91%** |
-| Precision | **80.28%** |
-| Recall | **79.67%** |
+**Main components**
+- Data validation with Great Expectations.
+- Experiment tracking with MLflow.
+- XGBoost model training and evaluation.
+- FastAPI backend and React frontend.
+- Docker and Docker Compose.
+- Automated CI workflow with GitHub Actions.
 
 <p>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-B47987?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Transformers-FF6F00?style=for-the-badge&logo=huggingface&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/Great%20Expectations-FF6F61?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 </p>
 
 ---
 
-### ✍️ GenAI LinkedIn Post Generator
-**Two-stage LLM pipeline · Few-shot learning · Streamlit app**
+### 2. [NEXTMOVE — AI-Powered Job Application Tracker](https://github.com/Hanasoummar/nextmove)
 
-An AI tool that analyzes a LinkedIn influencer's past posts, extracts topics and writing patterns, then generates new style-matched content on demand.
+**Generative AI · Full Stack Development · API Integration**
 
-| Stage | What happens |
-|---|---|
-| **Stage 1 — Analysis** | Ingests past posts and extracts topic, language, length & writing patterns via LLM |
-| **Stage 2 — Generation** | Relevant past posts become few-shot examples to guide Llama 3.3 — matching tone, structure and style precisely |
+A job application tracking platform that centralizes recruitment activities and uses LLMs to extract structured information from job descriptions.
 
+**Key features**
+- AI-powered extraction of company, job title, location, experience and required skills.
+- Review and validation of extracted job information before saving.
+- Centralized application dashboard with search and filtering.
+- Recruitment status tracking: Applied, Interview, Offer, Rejected and more.
+- Google Sheets synchronization for application records and status updates.
+
+**Application workflow**
+
+```text
+Job Description
+      ↓
+React + TypeScript Frontend
+      ↓
+FastAPI Backend
+      ↓
+LLM Information Extraction
+(Gemini / Groq)
+      ↓
+Structured Data Review
+      ↓
+SQLite Database
+      ↓
+Google Sheets Synchronization
 ```
-Past posts → Topic extraction → Select topic / length / language → Few-shot examples → Llama 3.3 via Groq → New post
-```
+
+**Technology stack**
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Llama%203.3-0467DF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"/>
 </p>
 
 ---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 3. DarijaBERT LoRA Fine-Tuning — Moroccan Darija NLP
 
-### 🏦 [FINVAULT — Banking Dashboard](https://github.com/Hanasoummar/FINVAULT-Banking-Dashboard)
-**3,000 clients · Full analytics pipeline**
+**Low-Resource NLP · Model Fine-Tuning · Text Classification**
 
-```
-CSV → PostgreSQL → Python EDA → Power BI
-```
+Fine-tuned DarijaBERT using LoRA for Moroccan Darija text classification and adapted MarianMT for Darija-to-English translation.
 
-| Finding | Value |
+**Key results**
+
+| Component | Result |
 |---|---|
-| Funding gap (loans vs deposits) | **$610M** |
-| Debt-layering risk (loan ↔ CC) | **r = 0.37** |
-| Private Bank concentration | **$0.81B** |
-| Mid-income credit exposure | **53%** |
-| Total fee revenue surfaced | **$158M** |
+| Parallel translation dataset | 44,714 sentence pairs |
+| Classification categories | 10 |
+| Classification F1-score | **82.7%** |
+| API inference latency | ~128 ms |
+
+**Technologies**
 
 <p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/LoRA%20%2F%20PEFT-B47987?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MarianMT-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 </p>
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 👥 [HR Analytics Dashboard](https://github.com/Hanasoummar/Hr_Analytics_Dashboard)
-**8,950 employees · Synthetic dataset · Tableau**
+### 4. [GenAI LinkedIn Post Generator](https://github.com/Hanasoummar)
 
-Built the full dataset from scratch (Python · Faker · NumPy), then a two-view Tableau dashboard for leadership and HR ops.
+**LLM Applications · Few-Shot Learning · Content Generation**
 
-| Finding | Value |
-|---|---|
-| Overall retention rate | **88.8%** |
-| PhD-level gender pay gap | **~16%** |
-| Workforce at HQ (New York) | **70%** |
-| Finance/IT Manager ceiling | **$110K+** |
-| Gender-neutral attrition | **~11% both** |
+An AI application that analyzes previous LinkedIn posts, extracts writing patterns and generates new content based on selected topics, language and length.
 
-<p>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-</p>
+**Technologies:** Python · Llama 3.3 · LangChain · Groq API · Streamlit
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-### 🛍️ [Customer Shopping Behavior](https://github.com/Hanasoummar/customer__behavior_analysis)
-**Retail analytics · Python + SQL + Power BI**
+### 5. [FINVAULT — Banking Analytics Dashboard](https://github.com/Hanasoummar/FINVAULT-Banking-Dashboard)
 
-```
-Python EDA → PostgreSQL → 10 SQL queries → Power BI
-```
+**Financial Analytics · SQL · Power BI**
 
-| Finding | Value |
-|---|---|
-| Subscriber rate | only **7.3%** 🚨 |
-| Loyal customers (10+ orders) | **79.9%** |
-| Male vs Female revenue | **$157K vs $75K** |
-| Discount-dependent SKUs | **~50% rate** ⚠️ |
-| Top revenue age group | Young Adults **$62K** |
+An end-to-end banking analytics project covering data exploration, PostgreSQL analysis and Power BI dashboard development for 3,000 customers.
 
-<p>
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+**Technologies:** Python · PostgreSQL · Power BI · DAX
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🔬 AI Ticket Similarity Assistant
-**Oracle R&D · Enterprise semantic search**
+### 6. [HR Analytics Dashboard](https://github.com/Hanasoummar/Hr_Analytics_Dashboard)
 
-Built during the Oracle internship. Semantic retrieval pipeline for grouping support tickets at scale.
+**People Analytics · Data Visualization**
 
-```
-Ticket Input
-    ↓
-Sentence Embeddings
-    ↓
-ChromaDB Vector Search
-    ↓
-Cross-Encoder Reranking
-    ↓
-FastAPI + React.js
-```
+An HR analytics project built on a dataset of 8,950 employees, with interactive Tableau dashboards for workforce and HR analysis.
 
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/ChromaDB-B47987?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=for-the-badge"/>
-</p>
+**Technologies:** Python · Faker · NumPy · Tableau
 
-</td>
-</tr>
-</table>
+---
+
+### 7. [Customer Shopping Behavior Analysis](https://github.com/Hanasoummar/customer__behavior_analysis)
+
+**Retail Analytics · SQL · Business Intelligence**
+
+Analyzed customer shopping behavior using Python, PostgreSQL and Power BI to identify purchasing patterns, customer segments and revenue trends.
+
+**Technologies:** Python · Pandas · PostgreSQL · SQL · Power BI
 
 <br/>
 
 ---
 
-
 ## `$ cat stack.txt`
 
-<div align="center">
-
-| Domain | Technologies |
+| Domain | Technologies & Tools |
 |:---|:---|
-| **Programming** | Python · R · SQL · Java |
-| **Data Analysis & Statistics** | EDA · Data Cleaning · Regression Analysis · MCA · PCA · Pandas · NumPy · ggplot2 · FactoMineR |
-| **AI / ML / NLP** | PyTorch · TensorFlow · Scikit-learn · HuggingFace · LoRA · LangChain · Sentence Transformers · Generative AI |
-| **BI & Visualization** | Power BI · Tableau · DAX · Data Modeling · KPI Tracking · Power Query · Matplotlib · Seaborn |
-| **Databases & Querying** | PostgreSQL · SQL Server · Oracle · MongoDB · Chroma DB · PL/SQL · Star Schema |
-| **ETL & Data Engineering** | Talend · Airflow · SQLAlchemy |
-| **Backend & Infra** | FastAPI · Docker · Git · OCI (Oracle Cloud) · REST APIs |
-| **Scraping** | Selenium · BeautifulSoup |
-| **Tools** | Excel · Jupyter  |
-| **Human Languages** | Arabic (Native) · Tamazight (Native) · French (Fluent) · English (Professional) |
-
-</div>
+| **Programming Languages** | Python · SQL · R · PL/SQL |
+| **Data Analysis & BI** | Pandas · NumPy · Advanced Excel · Power BI · Tableau · Matplotlib · Seaborn |
+| **Machine Learning** | Scikit-learn · XGBoost |
+| **Deep Learning** | PyTorch · TensorFlow · Transfer Learning |
+| **NLP & Generative AI** | Hugging Face · Transformers · MarianMT · DarijaBERT · LangChain · RAG · LoRA |
+| **Databases & ETL** | PostgreSQL · SQL Server · Oracle · MongoDB · ChromaDB · Talend |
+| **Backend & APIs** | FastAPI · REST APIs |
+| **MLOps & DevOps** | MLflow · Great Expectations · Docker · Git · GitHub Actions · CI/CD |
+| **Cloud** | AWS · Oracle Cloud Infrastructure (OCI) |
+| **BI & Reporting** | Power Query · DAX |
 
 <br/>
 
@@ -302,48 +305,40 @@ FastAPI + React.js
 ## `$ git log --oneline --currently-learning`
 
 ```bash
-→ Advanced RAG architectures & agentic AI systems
-→ MLOps & production model deployment pipelines
-→ Real-time data streaming & scalable data platforms
-→ LLM fine-tuning for domain-specific applications
+→ AWS Cloud Services & Architecture
+→ MLOps and model deployment workflows
+→ Advanced RAG architectures
+→ Agentic AI systems
+→ Scalable AI applications
 ```
 
 <br/>
 
 ---
+
 ## `$ ./connect.sh`
 
 ```python
 # connect.py
 
-if you_need in ["AI engineer", "data scientist", "someone who ships"]:
-    and problems_that_matter == True:
-        hana.reach_out("soummarhana@gmail.com")
-else:
-    # still reach out, honestly
-    hana.connect("linkedin.com/in/hanasoummar")
+if opportunity in ["Data Scientist", "AI Engineer"]:
+    hana.connect("Let's build something meaningful.")
+
+hana.reach_out("soummarhana@gmail.com")
 ```
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hanasoummar/)
 [![Email](https://img.shields.io/badge/Send%20a%20Message-Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soummarhana@gmail.com)
-
-</div>
-
-
-<div align="center">
+[![Portfolio](https://img.shields.io/badge/Explore%20My%20Portfolio-B47987?style=for-the-badge&logo=vercel&logoColor=white)](https://hana-soummar.vercel.app)
 
 <br/>
 
-
-
 ### ❝ Data tells stories. I build the systems that help people act on them. ❞
-*Made with care by Hana Soummar 🤍*
+
+*Made with care by Hana Soummar*
 
 </div>
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b47987,50:6f3e4c,100:6e424&height=120&section=footer" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b47987,50:6f3e4c,100:6e4249&height=120&section=footer" />
